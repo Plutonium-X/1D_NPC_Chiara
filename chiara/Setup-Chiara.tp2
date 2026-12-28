@@ -5,12 +5,14 @@ AUTHOR ~octavian@rosenranken.de~
 
 ALWAYS
  ACTION_DEFINE_ARRAY tra_reload BEGIN setup END
+ ACTION_DEFINE_ARRAY tra_noconvert BEGIN install END
  LAF HANDLE_CHARSETS
  INT_VAR
  infer_charset = 1
  STR_VAR
  tra_path = EVAL ~%MOD_FOLDER%/Languages~
  reload_array = tra_reload
+ noconvert_array = tra_noconvert
  END
  END
 
@@ -30,9 +32,10 @@ LANGUAGE ~Francais~ ~french~
 LANGUAGE ~English~ ~english~
 	~chiara/Languages/english/setup.tra~
 
-LANGUAGE ~Schinese~ ~schinese~
+LANGUAGE ~Simplified Chinese~ ~schinese~
 	~chiara/Languages/schinese/setup.tra~
-
+	~chiara/Languages/schinese/install.tra~
+	
 // Installation von Chiara
 BEGIN @4
 
